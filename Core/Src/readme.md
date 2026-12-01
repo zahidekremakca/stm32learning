@@ -1,0 +1,1 @@
+stm32f411ceu6 kartı üzerindeki KEY butonunu konfigurasyon kısmından pulldown olarak ayalarık ve butona basılı tutulduğu müddetçe kart üzerindeki mavi ledi yakan bir mantık programı kurduk
