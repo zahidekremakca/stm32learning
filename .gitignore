@@ -1,0 +1,17 @@
+# Build ve derleme çıktıları
+Debug/
+Release/
+build/
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.d
+
+# IDE / editör geçici dosyaları
+.settings/
+.cproject
+.project
+.mxproject
+*.launch
